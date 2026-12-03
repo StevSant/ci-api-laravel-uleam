@@ -14,7 +14,7 @@ class HealthController extends Controller
     public function __invoke(): JsonResponse
     {
         return response()->json([
-            'status' => 'ok',
+            'status' => 'down',
             'service' => config('app.name'),
             'timestamp' => now()->toIso8601String(),
         ]);
