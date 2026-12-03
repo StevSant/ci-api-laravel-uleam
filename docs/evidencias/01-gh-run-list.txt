@@ -1,0 +1,7 @@
+$ gh run list --limit 10
+completed	success	Merge pull request #1 from StevSant/feature/health-uptime	CI Laravel	main	push	47036724729	27s	2026-12-03T04:38:19Z
+completed	success	feat(health): change health status payload	CI Laravel	feature/health-uptime	pull_request	47036632978	21s	2026-12-03T04:37:35Z
+completed	success	fix(health): restore ok status in /api/health response	CI Laravel	feature/health-uptime	push	47036630577	17s	2026-12-03T04:37:33Z
+completed	failure	feat(health): change health status payload	CI Laravel	feature/health-uptime	pull_request	47036530651	16s	2026-12-03T04:36:43Z
+completed	failure	feat(health): report service status as down (controlled CI failure)	CI Laravel	feature/health-uptime	push	47036522298	25s	2026-12-03T04:36:39Z
+completed	success	feat: add Laravel API with /api/health and GitHub Actions CI	CI Laravel	main	push	47036404358	38s	2026-12-03T04:35:40Z

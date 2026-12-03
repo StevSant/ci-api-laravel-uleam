@@ -1,0 +1,404 @@
+$ gh run view 47036632978 --log
+Instalar dependencias y ejecutar pruebas	Set up job	2026-12-03T04:37:39.4008358Z Current runner version: '2.338.2'
+Instalar dependencias y ejecutar pruebas	Set up job	2026-12-03T04:37:39.4034153Z ##[group]Runner Image Provisioner
+Instalar dependencias y ejecutar pruebas	Set up job	2026-12-03T04:37:39.4035203Z Hosted Compute Agent
+Instalar dependencias y ejecutar pruebas	Set up job	2026-12-03T04:37:39.4036021Z Version: 20261111.635
+Instalar dependencias y ejecutar pruebas	Set up job	2026-12-03T04:37:39.4036905Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Instalar dependencias y ejecutar pruebas	Set up job	2026-12-03T04:37:39.4037824Z Build Date: 2026-11-11T01:49:01Z
+Instalar dependencias y ejecutar pruebas	Set up job	2026-12-03T04:37:39.4038621Z Worker ID: {ea13a0d4-2a7c-48f7-8f5b-7f6d7ab26d3e}
+Instalar dependencias y ejecutar pruebas	Set up job	2026-12-03T04:37:39.4039329Z Region: westus2
+Instalar dependencias y ejecutar pruebas	Set up job	2026-12-03T04:37:39.4040022Z Cloud: Azure
+Instalar dependencias y ejecutar pruebas	Set up job	2026-12-03T04:37:39.4040964Z ##[endgroup]
+Instalar dependencias y ejecutar pruebas	Set up job	2026-12-03T04:37:39.4043013Z ##[group]Operating System
+Instalar dependencias y ejecutar pruebas	Set up job	2026-12-03T04:37:39.4044015Z Ubuntu
+Instalar dependencias y ejecutar pruebas	Set up job	2026-12-03T04:37:39.4044975Z 26.04.1
+Instalar dependencias y ejecutar pruebas	Set up job	2026-12-03T04:37:39.4045804Z LTS
+Instalar dependencias y ejecutar pruebas	Set up job	2026-12-03T04:37:39.4046502Z ##[endgroup]
+Instalar dependencias y ejecutar pruebas	Set up job	2026-12-03T04:37:39.4047165Z ##[group]Runner Image
+Instalar dependencias y ejecutar pruebas	Set up job	2026-12-03T04:37:39.4048063Z Image: ubuntu-26.04
+Instalar dependencias y ejecutar pruebas	Set up job	2026-12-03T04:37:39.4048997Z Version: 20261122.9.1
+Instalar dependencias y ejecutar pruebas	Set up job	2026-12-03T04:37:39.4050264Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+Instalar dependencias y ejecutar pruebas	Set up job	2026-12-03T04:37:39.4051758Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+Instalar dependencias y ejecutar pruebas	Set up job	2026-12-03T04:37:39.4052575Z ##[endgroup]
+Instalar dependencias y ejecutar pruebas	Set up job	2026-12-03T04:37:39.4053563Z ##[group]GITHUB_TOKEN Permissions
+Instalar dependencias y ejecutar pruebas	Set up job	2026-12-03T04:37:39.4055397Z Contents: read
+Instalar dependencias y ejecutar pruebas	Set up job	2026-12-03T04:37:39.4056239Z Metadata: read
+Instalar dependencias y ejecutar pruebas	Set up job	2026-12-03T04:37:39.4056847Z ##[endgroup]
+Instalar dependencias y ejecutar pruebas	Set up job	2026-12-03T04:37:39.4058879Z Secret source: Actions
+Instalar dependencias y ejecutar pruebas	Set up job	2026-12-03T04:37:39.4059864Z Cache mode: write
+Instalar dependencias y ejecutar pruebas	Set up job	2026-12-03T04:37:39.4060508Z Prepare workflow directory
+Instalar dependencias y ejecutar pruebas	Set up job	2026-12-03T04:37:39.4369253Z Prepare all required actions
+Instalar dependencias y ejecutar pruebas	Set up job	2026-12-03T04:37:39.4423142Z Getting action download info
+Instalar dependencias y ejecutar pruebas	Set up job	2026-12-03T04:37:39.8458136Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+Instalar dependencias y ejecutar pruebas	Set up job	2026-12-03T04:37:39.9552919Z Download action repository 'shivammathur/setup-php@v2' (SHA:eb7c497e18156a6bbabfef1d3a82760b9eda3962)
+Instalar dependencias y ejecutar pruebas	Set up job	2026-12-03T04:37:40.2978869Z Download action repository 'actions/cache@v4' (SHA:0057852bfaa89a56745cba8c7296529d2fc39830)
+Instalar dependencias y ejecutar pruebas	Set up job	2026-12-03T04:37:40.4830960Z Complete job name: Instalar dependencias y ejecutar pruebas
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:40.5549607Z ##[group]Run actions/checkout@v4
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:40.5550370Z with:
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:40.5550807Z   repository: StevSant/ci-api-laravel-uleam
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:40.5554567Z   token: ***
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:40.5554985Z   ssh-strict: true
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:40.5555387Z   ssh-user: git
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:40.5555973Z   persist-credentials: true
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:40.5556444Z   clean: true
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:40.5556867Z   sparse-checkout-cone-mode: true
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:40.5557388Z   fetch-depth: 1
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:40.5557790Z   fetch-tags: false
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:40.5558211Z   show-progress: true
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:40.5558634Z   lfs: false
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:40.5559050Z   submodules: false
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:40.5559470Z   set-safe-directory: true
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:40.5559928Z   allow-unsafe-pr-checkout: false
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:40.5560713Z env:
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:40.5561097Z   PHP_VERSION: 8.4
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:40.5561531Z ##[endgroup]
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.2015061Z Syncing repository: StevSant/ci-api-laravel-uleam
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.2017733Z ##[group]Getting Git version info
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.2019235Z Working directory is '/home/runner/work/ci-api-laravel-uleam/ci-api-laravel-uleam'
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.2020951Z [command]/usr/bin/git version
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.2026470Z git version 2.56.1
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.2041384Z ##[endgroup]
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.2052913Z Temporarily overriding HOME='/home/runner/work/_temp/67bbadd7-1478-4b9e-bc63-cf0b7ff930d9' before making global git config changes
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.2055059Z Adding repository directory to the temporary git global config as a safe directory
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.2057717Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ci-api-laravel-uleam/ci-api-laravel-uleam
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.2139264Z Deleting the contents of '/home/runner/work/ci-api-laravel-uleam/ci-api-laravel-uleam'
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.2144073Z ##[group]Initializing the repository
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.2147839Z [command]/usr/bin/git init /home/runner/work/ci-api-laravel-uleam/ci-api-laravel-uleam
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.2517485Z hint: Using 'master' as the name for the initial branch. This default branch name
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.2521450Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.2525165Z hint: to use in all of your new repositories, which will suppress this warning,
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.2528421Z hint: call:
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.2530316Z hint:
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.2532437Z hint: 	git config --global init.defaultBranch <name>
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.2535099Z hint:
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.2537717Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.2541451Z hint: 'development'. The just-created branch can be renamed via this command:
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.2544417Z hint:
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.2546273Z hint: 	git branch -m <name>
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.2548375Z hint:
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.2550835Z hint: Disable this message with "git config set advice.defaultBranchName false"
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.2555166Z Initialized empty Git repository in /home/runner/work/ci-api-laravel-uleam/ci-api-laravel-uleam/.git/
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.2562149Z [command]/usr/bin/git remote add origin https://github.com/StevSant/ci-api-laravel-uleam
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.2707004Z ##[endgroup]
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.2709946Z ##[group]Disabling automatic garbage collection
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.2712465Z [command]/usr/bin/git config --local gc.auto 0
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.2744946Z ##[endgroup]
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.2747443Z ##[group]Setting up auth
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.2751952Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.2785832Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.5976249Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.6009658Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.6241426Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.6271829Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.6503727Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.6542515Z ##[endgroup]
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.6550044Z ##[group]Fetching the repository
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:41.6553872Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +dbed0e121678e5581a0a8672f10b42f4ab110311:refs/remotes/pull/1/merge
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:42.0034879Z From https://github.com/StevSant/ci-api-laravel-uleam
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:42.0037604Z  * [new ref]         dbed0e121678e5581a0a8672f10b42f4ab110311 -> pull/1/merge
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:42.0047777Z ##[endgroup]
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:42.0049607Z ##[group]Determining the checkout info
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:42.0051182Z ##[endgroup]
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:42.0052223Z [command]/usr/bin/git sparse-checkout disable
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:42.0094468Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:42.0121252Z ##[group]Checking out the ref
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:42.0123524Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/1/merge
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:42.0210818Z Note: switching to 'refs/remotes/pull/1/merge'.
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:42.0212022Z 
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:42.0213048Z You are in 'detached HEAD' state. You can look around, make experimental
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:42.0215471Z changes and commit them, and you can discard any commits you make in this
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:42.0219092Z state without impacting any branches by switching back to a branch.
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:42.0220740Z 
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:42.0221900Z If you want to create a new branch to retain commits you create, you may
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:42.0224271Z do so (now or later) by using -c with the switch command. Example:
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:42.0225522Z 
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:42.0226386Z   git switch -c <new-branch-name>
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:42.0227282Z 
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:42.0227994Z Or undo this operation with:
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:42.0228801Z 
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:42.0229463Z   git switch -
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:42.0230103Z 
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:42.0231326Z Turn off this advice by setting config variable advice.detachedHead to false
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:42.0232828Z 
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:42.0234725Z HEAD is now at dbed0e1 Merge 56c993966a287a1cf710648a5e6fe2a481b624ae into 438ae15b51094d77ba601b8e02660629f7456948
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:42.0334338Z ##[endgroup]
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:42.0460992Z [command]/usr/bin/git log -1 --format=%H
+Instalar dependencias y ejecutar pruebas	Descargar el código	2026-12-03T04:37:42.0481840Z dbed0e121678e5581a0a8672f10b42f4ab110311
+Instalar dependencias y ejecutar pruebas	Preparar PHP	2026-12-03T04:37:42.0755405Z ##[group]Run shivammathur/setup-php@v2
+Instalar dependencias y ejecutar pruebas	Preparar PHP	2026-12-03T04:37:42.0756597Z with:
+Instalar dependencias y ejecutar pruebas	Preparar PHP	2026-12-03T04:37:42.0757288Z   php-version: 8.4
+Instalar dependencias y ejecutar pruebas	Preparar PHP	2026-12-03T04:37:42.0758075Z   extensions: mbstring, pdo_sqlite
+Instalar dependencias y ejecutar pruebas	Preparar PHP	2026-12-03T04:37:42.0758993Z   coverage: none
+Instalar dependencias y ejecutar pruebas	Preparar PHP	2026-12-03T04:37:42.0759725Z   tools: composer:v2
+Instalar dependencias y ejecutar pruebas	Preparar PHP	2026-12-03T04:37:42.0760490Z   ini-file: production
+Instalar dependencias y ejecutar pruebas	Preparar PHP	2026-12-03T04:37:42.0768433Z   github-token: ***
+Instalar dependencias y ejecutar pruebas	Preparar PHP	2026-12-03T04:37:42.0769167Z env:
+Instalar dependencias y ejecutar pruebas	Preparar PHP	2026-12-03T04:37:42.0769825Z   PHP_VERSION: 8.4
+Instalar dependencias y ejecutar pruebas	Preparar PHP	2026-12-03T04:37:42.0770623Z ##[endgroup]
+Instalar dependencias y ejecutar pruebas	Preparar PHP	2026-12-03T04:37:42.1121583Z [command]/usr/bin/bash /home/runner/work/_actions/shivammathur/setup-php/v2/src/scripts/run.sh
+Instalar dependencias y ejecutar pruebas	Preparar PHP	2026-12-03T04:37:42.1563612Z 
+Instalar dependencias y ejecutar pruebas	Preparar PHP	2026-12-03T04:37:42.1564973Z ==> Setup PHP
+Instalar dependencias y ejecutar pruebas	Preparar PHP	2026-12-03T04:37:44.1294222Z ✓ PHP Installed PHP 8.4.28
+Instalar dependencias y ejecutar pruebas	Preparar PHP	2026-12-03T04:37:44.1295480Z 
+Instalar dependencias y ejecutar pruebas	Preparar PHP	2026-12-03T04:37:44.1296214Z ==> Setup Extensions
+Instalar dependencias y ejecutar pruebas	Preparar PHP	2026-12-03T04:37:44.1761620Z ✓ mbstring Enabled
+Instalar dependencias y ejecutar pruebas	Preparar PHP	2026-12-03T04:37:44.1772621Z ✓ pdo_sqlite Enabled
+Instalar dependencias y ejecutar pruebas	Preparar PHP	2026-12-03T04:37:44.1773159Z 
+Instalar dependencias y ejecutar pruebas	Preparar PHP	2026-12-03T04:37:44.1773568Z ==> Setup Tools
+Instalar dependencias y ejecutar pruebas	Preparar PHP	2026-12-03T04:37:44.4353158Z ✓ composer Added composer 2.11.3
+Instalar dependencias y ejecutar pruebas	Preparar PHP	2026-12-03T04:37:44.4353983Z 
+Instalar dependencias y ejecutar pruebas	Preparar PHP	2026-12-03T04:37:44.4354481Z ==> Setup Coverage
+Instalar dependencias y ejecutar pruebas	Preparar PHP	2026-12-03T04:37:44.6429544Z ✓ none Disabled Xdebug and PCOV
+Instalar dependencias y ejecutar pruebas	Preparar PHP	2026-12-03T04:37:44.6430223Z 
+Instalar dependencias y ejecutar pruebas	Preparar PHP	2026-12-03T04:37:44.6430791Z ==> Sponsor setup-php
+Instalar dependencias y ejecutar pruebas	Preparar PHP	2026-12-03T04:37:44.6431419Z ✓ setup-php https://setup-php.com/sponsor
+Instalar dependencias y ejecutar pruebas	Validar composer.json y composer.lock	2026-12-03T04:37:44.6602209Z ##[group]Run composer validate --strict
+Instalar dependencias y ejecutar pruebas	Validar composer.json y composer.lock	2026-12-03T04:37:44.6602538Z composer validate --strict
+Instalar dependencias y ejecutar pruebas	Validar composer.json y composer.lock	2026-12-03T04:37:44.6638555Z shell: /usr/bin/bash -e {0}
+Instalar dependencias y ejecutar pruebas	Validar composer.json y composer.lock	2026-12-03T04:37:44.6638809Z env:
+Instalar dependencias y ejecutar pruebas	Validar composer.json y composer.lock	2026-12-03T04:37:44.6638998Z   PHP_VERSION: 8.4
+Instalar dependencias y ejecutar pruebas	Validar composer.json y composer.lock	2026-12-03T04:37:44.6639189Z   COMPOSER_PROCESS_TIMEOUT: 0
+Instalar dependencias y ejecutar pruebas	Validar composer.json y composer.lock	2026-12-03T04:37:44.6639424Z   COMPOSER_NO_INTERACTION: 1
+Instalar dependencias y ejecutar pruebas	Validar composer.json y composer.lock	2026-12-03T04:37:44.6639627Z   COMPOSER_NO_AUDIT: 1
+Instalar dependencias y ejecutar pruebas	Validar composer.json y composer.lock	2026-12-03T04:37:44.6639814Z ##[endgroup]
+Instalar dependencias y ejecutar pruebas	Validar composer.json y composer.lock	2026-12-03T04:37:44.8244822Z ./composer.json is valid
+Instalar dependencias y ejecutar pruebas	Obtener el directorio de caché de Composer	2026-12-03T04:37:44.8382767Z ##[group]Run echo "dir=$(composer config cache-files-dir)" >> "$GITHUB_OUTPUT"
+Instalar dependencias y ejecutar pruebas	Obtener el directorio de caché de Composer	2026-12-03T04:37:44.8383246Z echo "dir=$(composer config cache-files-dir)" >> "$GITHUB_OUTPUT"
+Instalar dependencias y ejecutar pruebas	Obtener el directorio de caché de Composer	2026-12-03T04:37:44.8415269Z shell: /usr/bin/bash -e {0}
+Instalar dependencias y ejecutar pruebas	Obtener el directorio de caché de Composer	2026-12-03T04:37:44.8415497Z env:
+Instalar dependencias y ejecutar pruebas	Obtener el directorio de caché de Composer	2026-12-03T04:37:44.8415770Z   PHP_VERSION: 8.4
+Instalar dependencias y ejecutar pruebas	Obtener el directorio de caché de Composer	2026-12-03T04:37:44.8415998Z   COMPOSER_PROCESS_TIMEOUT: 0
+Instalar dependencias y ejecutar pruebas	Obtener el directorio de caché de Composer	2026-12-03T04:37:44.8416220Z   COMPOSER_NO_INTERACTION: 1
+Instalar dependencias y ejecutar pruebas	Obtener el directorio de caché de Composer	2026-12-03T04:37:44.8416421Z   COMPOSER_NO_AUDIT: 1
+Instalar dependencias y ejecutar pruebas	Obtener el directorio de caché de Composer	2026-12-03T04:37:44.8416611Z ##[endgroup]
+Instalar dependencias y ejecutar pruebas	Restaurar caché de Composer	2026-12-03T04:37:45.1296896Z ##[group]Run actions/cache@v4
+Instalar dependencias y ejecutar pruebas	Restaurar caché de Composer	2026-12-03T04:37:45.1297174Z with:
+Instalar dependencias y ejecutar pruebas	Restaurar caché de Composer	2026-12-03T04:37:45.1297375Z   path: /home/runner/.cache/composer/files
+Instalar dependencias y ejecutar pruebas	Restaurar caché de Composer	2026-12-03T04:37:45.1297783Z   key: composer-Linux-php8.4-70492fb60f4805d9c8ab16db02423e5eca2a7b6894cb6e293c16a4ccfe5a9562
+Instalar dependencias y ejecutar pruebas	Restaurar caché de Composer	2026-12-03T04:37:45.1298400Z   restore-keys: composer-Linux-php8.4-
+Instalar dependencias y ejecutar pruebas	Restaurar caché de Composer	2026-12-03T04:37:45.1298641Z   enableCrossOsArchive: false
+Instalar dependencias y ejecutar pruebas	Restaurar caché de Composer	2026-12-03T04:37:45.1298861Z   fail-on-cache-miss: false
+Instalar dependencias y ejecutar pruebas	Restaurar caché de Composer	2026-12-03T04:37:45.1299057Z   lookup-only: false
+Instalar dependencias y ejecutar pruebas	Restaurar caché de Composer	2026-12-03T04:37:45.1299232Z   save-always: false
+Instalar dependencias y ejecutar pruebas	Restaurar caché de Composer	2026-12-03T04:37:45.1299397Z env:
+Instalar dependencias y ejecutar pruebas	Restaurar caché de Composer	2026-12-03T04:37:45.1299557Z   PHP_VERSION: 8.4
+Instalar dependencias y ejecutar pruebas	Restaurar caché de Composer	2026-12-03T04:37:45.1299738Z   COMPOSER_PROCESS_TIMEOUT: 0
+Instalar dependencias y ejecutar pruebas	Restaurar caché de Composer	2026-12-03T04:37:45.1299945Z   COMPOSER_NO_INTERACTION: 1
+Instalar dependencias y ejecutar pruebas	Restaurar caché de Composer	2026-12-03T04:37:45.1300138Z   COMPOSER_NO_AUDIT: 1
+Instalar dependencias y ejecutar pruebas	Restaurar caché de Composer	2026-12-03T04:37:45.1300321Z ##[endgroup]
+Instalar dependencias y ejecutar pruebas	Restaurar caché de Composer	2026-12-03T04:37:45.2813742Z (node:2656) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+Instalar dependencias y ejecutar pruebas	Restaurar caché de Composer	2026-12-03T04:37:45.2814679Z (Use `node --trace-deprecation ...` to show where the warning was created)
+Instalar dependencias y ejecutar pruebas	Restaurar caché de Composer	2026-12-03T04:37:45.9138668Z Cache hit for: composer-Linux-php8.4-70492fb60f4805d9c8ab16db02423e5eca2a7b6894cb6e293c16a4ccfe5a9562
+Instalar dependencias y ejecutar pruebas	Restaurar caché de Composer	2026-12-03T04:37:45.9246919Z (node:2656) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+Instalar dependencias y ejecutar pruebas	Restaurar caché de Composer	2026-12-03T04:37:47.3511856Z Received 11739661 of 15933965 (73.7%), 11.2 MBs/sec
+Instalar dependencias y ejecutar pruebas	Restaurar caché de Composer	2026-12-03T04:37:47.3883960Z Received 15933965 of 15933965 (100.0%), 14.6 MBs/sec
+Instalar dependencias y ejecutar pruebas	Restaurar caché de Composer	2026-12-03T04:37:47.3884409Z Cache Size: ~15 MB (15933965 B)
+Instalar dependencias y ejecutar pruebas	Restaurar caché de Composer	2026-12-03T04:37:47.3905971Z [command]/usr/bin/tar -xf /home/runner/work/_temp/55c5b763-1e44-4063-9919-5a1972df5eb3/cache.tzst -P -C /home/runner/work/ci-api-laravel-uleam/ci-api-laravel-uleam --use-compress-program unzstd
+Instalar dependencias y ejecutar pruebas	Restaurar caché de Composer	2026-12-03T04:37:47.4241134Z Cache restored successfully
+Instalar dependencias y ejecutar pruebas	Restaurar caché de Composer	2026-12-03T04:37:47.6326463Z Cache restored from key: composer-Linux-php8.4-70492fb60f4805d9c8ab16db02423e5eca2a7b6894cb6e293c16a4ccfe5a9562
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:47.6451552Z ##[group]Run composer install --no-interaction --prefer-dist --no-progress
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:47.6452021Z composer install --no-interaction --prefer-dist --no-progress
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:47.6481869Z shell: /usr/bin/bash -e {0}
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:47.6482089Z env:
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:47.6482260Z   PHP_VERSION: 8.4
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:47.6482451Z   COMPOSER_PROCESS_TIMEOUT: 0
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:47.6482668Z   COMPOSER_NO_INTERACTION: 1
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:47.6482872Z   COMPOSER_NO_AUDIT: 1
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:47.6483054Z ##[endgroup]
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:47.7800076Z Installing dependencies from lock file (including require-dev)
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:47.7834016Z Verifying lock file contents can be installed on current platform.
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0166037Z Package operations: 110 installs, 0 updates, 0 removals
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0386411Z   - Installing doctrine/inflector (2.1.1): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0405198Z   - Installing doctrine/lexer (3.0.3): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0410999Z   - Installing dragonmantank/cron-expression (v3.6.1): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0440696Z   - Installing symfony/deprecation-contracts (v3.8.1): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0456305Z   - Installing psr/container (2.0.2): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0476579Z   - Installing fakerphp/faker (v1.24.1): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0477181Z   - Installing symfony/polyfill-mbstring (v1.43.3): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0493061Z   - Installing symfony/polyfill-deepclone (v1.43.2): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0494001Z   - Installing symfony/http-foundation (v8.2.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0494777Z   - Installing fruitcake/php-cors (v1.4.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0528036Z   - Installing symfony/polyfill-php82 (v1.43.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0536475Z   - Installing symfony/polyfill-php80 (v1.43.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0537274Z   - Installing psr/http-message (2.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0537957Z   - Installing psr/http-factory (1.1.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0538606Z   - Installing psr/http-client (1.0.3): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0539481Z   - Installing guzzlehttp/psr7 (3.6.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0540172Z   - Installing guzzlehttp/promises (3.2.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0540838Z   - Installing guzzlehttp/guzzle (8.6.2): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0541644Z   - Installing guzzlehttp/uri-template (v2.0.1): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0543618Z   - Installing symfony/polyfill-intl-normalizer (v1.43.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0545184Z   - Installing symfony/polyfill-intl-grapheme (v1.43.3): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0547113Z   - Installing symfony/polyfill-ctype (v1.37.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0548977Z   - Installing symfony/string (v8.2.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0550710Z   - Installing symfony/service-contracts (v3.8.1): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0552384Z   - Installing symfony/polyfill-php85 (v1.44.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0576634Z   - Installing symfony/console (v8.2.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0577403Z   - Installing nunomaduro/termwind (v2.4.1): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0578254Z   - Installing voku/portable-ascii (2.1.1): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0579038Z   - Installing phpoption/phpoption (1.10.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0579805Z   - Installing graham-campbell/result-type (v1.2.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0580562Z   - Installing vlucas/phpdotenv (v5.8.1): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0581280Z   - Installing symfony/css-selector (v8.2.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0582071Z   - Installing tijsverkoyen/css-to-inline-styles (v2.4.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0582853Z   - Installing symfony/var-dumper (v8.2.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0583540Z   - Installing symfony/uid (v8.2.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0584463Z   - Installing symfony/routing (v8.2.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0585524Z   - Installing symfony/process (v8.2.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0586614Z   - Installing symfony/polyfill-php86 (v1.43.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0587370Z   - Installing symfony/polyfill-php84 (v1.43.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0588139Z   - Installing symfony/polyfill-intl-idn (v1.43.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0588849Z   - Installing symfony/mime (v8.2.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0589534Z   - Installing psr/event-dispatcher (1.0.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0590320Z   - Installing symfony/event-dispatcher-contracts (v3.8.1): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0598678Z   - Installing symfony/event-dispatcher (v8.2.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0599480Z   - Installing psr/log (3.0.2): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0600174Z   - Installing egulias/email-validator (4.0.5): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0600907Z   - Installing symfony/mailer (v8.2.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0601629Z   - Installing symfony/error-handler (v8.2.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0602356Z   - Installing symfony/http-kernel (v8.2.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0603041Z   - Installing symfony/finder (v8.2.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0603712Z   - Installing ramsey/collection (2.1.1): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0604353Z   - Installing brick/math (1.0.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0604969Z   - Installing ramsey/uuid (4.10.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0605759Z   - Installing psr/simple-cache (3.0.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0606560Z   - Installing symfony/translation-contracts (v3.8.1): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0607340Z   - Installing symfony/translation (v8.2.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0608058Z   - Installing symfony/polyfill-time (v1.42.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0608760Z   - Installing psr/clock (1.0.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0609439Z   - Installing symfony/clock (v8.2.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0610363Z   - Installing carbonphp/carbon-doctrine-types (3.2.1): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0611120Z   - Installing nesbot/carbon (3.15.2): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0612823Z   - Installing monolog/monolog (3.13.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0614688Z   - Installing league/uri-interfaces (7.10.1): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0616806Z   - Installing league/uri (7.10.1): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0618981Z   - Installing league/mime-type-detection (1.17.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0620845Z   - Installing league/flysystem-local (3.35.3): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0622771Z   - Installing league/flysystem (3.36.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0624565Z   - Installing nette/utils (v4.1.6): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0649874Z   - Installing nette/schema (v1.4.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0650562Z   - Installing dflydev/dot-access-data (v3.0.3): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0651959Z   - Installing league/config (v1.2.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0652514Z   - Installing league/commonmark (2.10.11): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0653105Z   - Installing laravel/serializable-closure (v2.2.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0653674Z   - Installing laravel/prompts (v0.3.28): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0654185Z   - Installing laravel/framework (v13.45.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0654722Z   - Installing laravel/pail (v1.3.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0655245Z   - Installing laravel/agent-detector (v2.0.5): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0655908Z   - Installing laravel/pao (v1.1.6): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0656368Z   - Installing laravel/pint (v1.32.3): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0656894Z   - Installing nikic/php-parser (v5.10.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0657585Z   - Installing psy/psysh (v0.12.24): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0658054Z   - Installing laravel/tinker (v3.2.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0658571Z   - Installing hamcrest/hamcrest-php (v3.0.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0659292Z   - Installing mockery/mockery (1.6.15): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0659824Z   - Installing filp/whoops (2.19.3): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0660399Z   - Installing nunomaduro/collision (v8.9.6): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0661050Z   - Installing staabm/side-effects-detector (1.0.5): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0661691Z   - Installing sebastian/version (6.0.2): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0662851Z   - Installing sebastian/type (6.0.4): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0664795Z   - Installing sebastian/recursion-context (7.0.1): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0666894Z   - Installing sebastian/object-reflector (5.0.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0668818Z   - Installing sebastian/object-enumerator (7.0.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0670635Z   - Installing sebastian/global-state (8.0.3): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0672539Z   - Installing sebastian/exporter (7.0.3): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0674299Z   - Installing sebastian/environment (8.1.2): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0676310Z   - Installing sebastian/diff (7.0.1): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0678080Z   - Installing sebastian/comparator (7.1.8): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0679964Z   - Installing sebastian/cli-parser (4.2.1): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0681909Z   - Installing phpunit/php-timer (8.0.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0683675Z   - Installing phpunit/php-text-template (5.0.1): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0685697Z   - Installing phpunit/php-invoker (6.0.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0687645Z   - Installing phpunit/php-file-iterator (6.0.2): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0689447Z   - Installing theseer/tokenizer (2.0.1): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0691487Z   - Installing sebastian/lines-of-code (4.0.1): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0693209Z   - Installing sebastian/complexity (5.0.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0695038Z   - Installing phpunit/php-code-coverage (12.5.8): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0697139Z   - Installing phar-io/version (3.2.1): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0699168Z   - Installing phar-io/manifest (2.0.4): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0701096Z   - Installing myclabs/deep-copy (1.14.0): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:48.0703074Z   - Installing phpunit/phpunit (12.5.45): Extracting archive
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:49.7280336Z Generating optimized autoload files
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:50.6247393Z > Illuminate\Foundation\ComposerScripts::postAutoloadDump
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:50.6401490Z > @php artisan package:discover --ansi
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:50.7749139Z 
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:50.7749856Z    INFO  Discovering packages.  
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:50.7750084Z 
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:50.7779124Z   laravel/pail .......................................................... DONE
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:50.7782437Z   laravel/pao ........................................................... DONE
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:50.7785739Z   laravel/tinker ........................................................ DONE
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:50.7789511Z   nesbot/carbon ......................................................... DONE
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:50.7792536Z   nunomaduro/collision .................................................. DONE
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:50.7795846Z   nunomaduro/termwind ................................................... DONE
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:50.7796945Z 
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:50.7910051Z 80 packages you are using are looking for funding.
+Instalar dependencias y ejecutar pruebas	Instalar dependencias	2026-12-03T04:37:50.7910429Z Use the `composer fund` command to find out more!
+Instalar dependencias y ejecutar pruebas	Validación sintáctica (php -l)	2026-12-03T04:37:50.8101916Z ##[group]Run find app bootstrap config routes tests -name '*.php' -print0 | xargs -0 -n1 php -l > /dev/null
+Instalar dependencias y ejecutar pruebas	Validación sintáctica (php -l)	2026-12-03T04:37:50.8102543Z find app bootstrap config routes tests -name '*.php' -print0 | xargs -0 -n1 php -l > /dev/null
+Instalar dependencias y ejecutar pruebas	Validación sintáctica (php -l)	2026-12-03T04:37:50.8132605Z shell: /usr/bin/bash -e {0}
+Instalar dependencias y ejecutar pruebas	Validación sintáctica (php -l)	2026-12-03T04:37:50.8132831Z env:
+Instalar dependencias y ejecutar pruebas	Validación sintáctica (php -l)	2026-12-03T04:37:50.8133004Z   PHP_VERSION: 8.4
+Instalar dependencias y ejecutar pruebas	Validación sintáctica (php -l)	2026-12-03T04:37:50.8133207Z   COMPOSER_PROCESS_TIMEOUT: 0
+Instalar dependencias y ejecutar pruebas	Validación sintáctica (php -l)	2026-12-03T04:37:50.8133426Z   COMPOSER_NO_INTERACTION: 1
+Instalar dependencias y ejecutar pruebas	Validación sintáctica (php -l)	2026-12-03T04:37:50.8133632Z   COMPOSER_NO_AUDIT: 1
+Instalar dependencias y ejecutar pruebas	Validación sintáctica (php -l)	2026-12-03T04:37:50.8133822Z ##[endgroup]
+Instalar dependencias y ejecutar pruebas	Preparar el entorno	2026-12-03T04:37:51.9026400Z ##[group]Run cp .env.example .env
+Instalar dependencias y ejecutar pruebas	Preparar el entorno	2026-12-03T04:37:51.9026686Z cp .env.example .env
+Instalar dependencias y ejecutar pruebas	Preparar el entorno	2026-12-03T04:37:51.9026909Z php artisan key:generate
+Instalar dependencias y ejecutar pruebas	Preparar el entorno	2026-12-03T04:37:51.9056262Z shell: /usr/bin/bash -e {0}
+Instalar dependencias y ejecutar pruebas	Preparar el entorno	2026-12-03T04:37:51.9056479Z env:
+Instalar dependencias y ejecutar pruebas	Preparar el entorno	2026-12-03T04:37:51.9056667Z   PHP_VERSION: 8.4
+Instalar dependencias y ejecutar pruebas	Preparar el entorno	2026-12-03T04:37:51.9056866Z   COMPOSER_PROCESS_TIMEOUT: 0
+Instalar dependencias y ejecutar pruebas	Preparar el entorno	2026-12-03T04:37:51.9057079Z   COMPOSER_NO_INTERACTION: 1
+Instalar dependencias y ejecutar pruebas	Preparar el entorno	2026-12-03T04:37:51.9057277Z   COMPOSER_NO_AUDIT: 1
+Instalar dependencias y ejecutar pruebas	Preparar el entorno	2026-12-03T04:37:51.9057460Z ##[endgroup]
+Instalar dependencias y ejecutar pruebas	Preparar el entorno	2026-12-03T04:37:52.0418048Z 
+Instalar dependencias y ejecutar pruebas	Preparar el entorno	2026-12-03T04:37:52.0418332Z    INFO  Application key set successfully.  
+Instalar dependencias y ejecutar pruebas	Preparar el entorno	2026-12-03T04:37:52.0418622Z 
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:37:52.0553544Z ##[group]Run php artisan test
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:37:52.0553815Z php artisan test
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:37:52.0583264Z shell: /usr/bin/bash -e {0}
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:37:52.0583479Z env:
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:37:52.0583650Z   PHP_VERSION: 8.4
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:37:52.0583839Z   COMPOSER_PROCESS_TIMEOUT: 0
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:37:52.0584056Z   COMPOSER_NO_INTERACTION: 1
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:37:52.0584259Z   COMPOSER_NO_AUDIT: 1
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:37:52.0584448Z ##[endgroup]
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:37:52.3211779Z 
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:37:52.3212690Z    PASS  Tests\Unit\ExampleTest
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:37:52.3232261Z   ✓ that true is true
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:37:52.4046970Z 
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:37:52.4047878Z    PASS  Tests\Feature\ApiNotFoundTest
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:37:52.4051964Z   ✓ unknown api route returns json 404                                   0.08s  
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:37:52.4053042Z   ✓ health endpoint rejects post requests
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:37:52.4192307Z 
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:37:52.4192873Z    PASS  Tests\Feature\ExampleTest
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:37:52.4195903Z   ✓ the application returns a successful response                        0.01s  
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:37:52.4291298Z 
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:37:52.4291851Z    PASS  Tests\Feature\HealthEndpointTest
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:37:52.4295180Z   ✓ health endpoint reports ok status                                    0.01s  
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:37:52.4296667Z   ✓ health endpoint returns the configured service name
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:37:52.4297107Z 
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:37:52.4297673Z   Tests:    6 passed (16 assertions)
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:37:52.4298136Z   Duration: 0.19s
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:37:52.4298343Z 
+Instalar dependencias y ejecutar pruebas	Post Restaurar caché de Composer	2026-12-03T04:37:52.5034521Z Post job cleanup.
+Instalar dependencias y ejecutar pruebas	Post Restaurar caché de Composer	2026-12-03T04:37:52.5937170Z Cache hit occurred on the primary key composer-Linux-php8.4-70492fb60f4805d9c8ab16db02423e5eca2a7b6894cb6e293c16a4ccfe5a9562, not saving cache.
+Instalar dependencias y ejecutar pruebas	Post Restaurar caché de Composer	2026-12-03T04:37:52.5938257Z (node:2962) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+Instalar dependencias y ejecutar pruebas	Post Restaurar caché de Composer	2026-12-03T04:37:52.5938789Z (Use `node --trace-deprecation ...` to show where the warning was created)
+Instalar dependencias y ejecutar pruebas	Post Descargar el código	2026-12-03T04:37:52.6052107Z Post job cleanup.
+Instalar dependencias y ejecutar pruebas	Post Descargar el código	2026-12-03T04:37:52.6725383Z [command]/usr/bin/git version
+Instalar dependencias y ejecutar pruebas	Post Descargar el código	2026-12-03T04:37:52.6760857Z git version 2.56.1
+Instalar dependencias y ejecutar pruebas	Post Descargar el código	2026-12-03T04:37:52.6792851Z Temporarily overriding HOME='/home/runner/work/_temp/a7976019-d257-4eab-b86c-a524a5163afc' before making global git config changes
+Instalar dependencias y ejecutar pruebas	Post Descargar el código	2026-12-03T04:37:52.6793971Z Adding repository directory to the temporary git global config as a safe directory
+Instalar dependencias y ejecutar pruebas	Post Descargar el código	2026-12-03T04:37:52.6796925Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ci-api-laravel-uleam/ci-api-laravel-uleam
+Instalar dependencias y ejecutar pruebas	Post Descargar el código	2026-12-03T04:37:52.6830349Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Instalar dependencias y ejecutar pruebas	Post Descargar el código	2026-12-03T04:37:52.6866165Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Instalar dependencias y ejecutar pruebas	Post Descargar el código	2026-12-03T04:37:52.7136673Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Instalar dependencias y ejecutar pruebas	Post Descargar el código	2026-12-03T04:37:52.7176201Z http.https://github.com/.extraheader
+Instalar dependencias y ejecutar pruebas	Post Descargar el código	2026-12-03T04:37:52.7177590Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+Instalar dependencias y ejecutar pruebas	Post Descargar el código	2026-12-03T04:37:52.7205500Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Instalar dependencias y ejecutar pruebas	Post Descargar el código	2026-12-03T04:37:52.7516864Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Instalar dependencias y ejecutar pruebas	Post Descargar el código	2026-12-03T04:37:52.7547039Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Instalar dependencias y ejecutar pruebas	Complete job	2026-12-03T04:37:52.7920284Z Cleaning up orphan processes
+Instalar dependencias y ejecutar pruebas	Complete job	2026-12-03T04:37:52.8256662Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/cache@v4, actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

@@ -1,0 +1,27 @@
+$ gh pr view 1
+title:	feat(health): change health status payload
+state:	MERGED
+author:	StevSant
+labels:	
+assignees:	
+reviewers:	
+projects:	
+milestone:	
+number:	1
+url:	https://github.com/StevSant/ci-api-laravel-uleam/pull/1
+additions:	0
+deletions:	0
+auto-merge:	disabled
+--
+## Summary
+- Changes the `status` value returned by `GET /api/health`.
+- Practice 4.2: this PR first carries a deliberate, controlled failure (`"status": "down"`) so the CI run goes red, then a follow-up commit on the same branch fixes it.
+
+## Test plan
+- [ ] CI job `verificar` fails on the controlled-failure commit (`HealthEndpointTest`)
+- [ ] CI job `verificar` passes after the fix commit
+- [ ] `deploy` job runs only after merge (push to `main`)
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
+https://claude.ai/code/session_01JUkverwq1kS89Q2Qy4HGHU

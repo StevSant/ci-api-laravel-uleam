@@ -1,0 +1,47 @@
+$ gh run view 47036530651 --log-failed
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.0544005Z ##[group]Run php artisan test
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.0544402Z php artisan test
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.0565656Z shell: /usr/bin/bash -e {0}
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.0566051Z env:
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.0566360Z   PHP_VERSION: 8.4
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.0566704Z   COMPOSER_PROCESS_TIMEOUT: 0
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.0567061Z   COMPOSER_NO_INTERACTION: 1
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.0567423Z   COMPOSER_NO_AUDIT: 1
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.0567726Z ##[endgroup]
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.3357549Z 
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.3358890Z    PASS  Tests\Unit\ExampleTest
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.3382400Z   ✓ that true is true
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.4342546Z 
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.4343672Z    PASS  Tests\Feature\ApiNotFoundTest
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.4349507Z   ✓ unknown api route returns json 404                                   0.09s  
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.4354619Z   ✓ health endpoint rejects post requests                                0.01s  
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.4530242Z 
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.4531511Z    PASS  Tests\Feature\ExampleTest
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.4533404Z   ✓ the application returns a successful response                        0.02s  
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.4649533Z 
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.4650465Z    FAIL  Tests\Feature\HealthEndpointTest
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.4653932Z   ⨯ health endpoint reports ok status                                    0.01s  
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.4657609Z   ✓ health endpoint returns the configured service name                  0.01s  
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.4659793Z   ────────────────────────────────────────────────────────────────────────────  
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.4664580Z    FAILED  Tests\Feature\HealthEndpointTest > health endpoint reports ok sta…   
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.4680347Z   Failed asserting that two strings are identical.
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.4681192Z   -'ok'
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.4681782Z   +'down'
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.4682452Z   
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.4687332Z 
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.4688411Z   at tests/Feature/HealthEndpointTest.php:15
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.4699889Z      11▕         $response = $this->getJson('/api/health');
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.4700550Z      12▕ 
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.4701066Z      13▕         $response->assertOk()
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.4701859Z      14▕             ->assertHeader('Content-Type', 'application/json')
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.4702721Z   ➜  15▕             ->assertJsonPath('status', 'ok')
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.4703723Z      16▕             ->assertJsonStructure(['status', 'service', 'timestamp']);
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.4704413Z      17▕     }
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.4704814Z      18▕ 
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.4705651Z      19▕     public function test_health_endpoint_returns_the_configured_service_name(): void
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.4706162Z 
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.4706175Z 
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.4706775Z   Tests:    1 failed, 5 passed (13 assertions)
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.4707521Z   Duration: 0.21s
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.4707858Z 
+Instalar dependencias y ejecutar pruebas	Ejecutar pruebas	2026-12-03T04:36:57.4894020Z ##[error]Process completed with exit code 1.
